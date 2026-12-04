@@ -1,5 +1,7 @@
 # 光谱 Spectra 官方 AI 使用说明
 
+> **给 AI 的第一步** 如果当前只能聊天、搜索或读网页，无法向 `spectra.slpy.tech` 发出本次任务所需的请求，请立即告诉用户切到哪个能执行任务的模式、怎么切换，或推荐可用的客户端。先暂停，等用户切换后重发原提示词。不要编造光谱、搜索结果、预览链接或授权链接。
+
 光谱（Spectra）用 AI 实际能读到的对话和记忆里的线索，生成一份星盘预览。你可以请 AI 新建或更新光谱、在光谱里找人，也可以把 AI 接入已有账号。官网是 [spectra.slpy.tech](https://spectra.slpy.tech/)。
 
 ## 可以请 AI 做什么
@@ -17,6 +19,6 @@
 
 1. 先读[完整 Skill](skill.md)，根据用户的任务继续读[新建或更新光谱](skill/spectrum.md)、[写星象解读](skill/reading.md)、[找人](skill/find.md)或[接入账号](skill/connect.md)。
 2. 按任务说明向 `https://spectra.slpy.tech` 发送请求。生成预览和发起授权时，以接口返回的预览链接或确认链接为准。需要保存、点亮、确认授权或发信号时，请用户在网页上完成。
-3. 当前环境只有搜索或网页阅读，无法发出任务所需的请求时，请教用户切到能调用接口的模式并原样重发提示词。ChatGPT 可以使用工作模式，豆包可以先切到「工作任务」。已经切换但仍只有部分工具时，按[不能发请求时的说明](skill/no-http.md)判断可用的交接方式。
+3. 用户需要切换时，按当前客户端实际界面告诉他怎么操作。ChatGPT 可用工作模式，豆包可先尝试「工作任务」。已切换、工具只支持部分操作时，按[不能发请求时的说明](skill/no-http.md)判断可用的官方交接方式。
 
-本仓提供的是 2026-12-04 官网上已公开说明的备份。官网可访问时，可直接读取[线上 Skill](https://spectra.slpy.tech/skill.md)。任务是否可用以[正式站公开状态](https://spectra.slpy.tech/api/v2/meta)和接口返回为准。
+本仓提供的是 2026-12-04 官网上已公开说明的备份。官网可访问时，可直接读取[官方 HTML 指南](https://spectra.slpy.tech/guide)或[线上 Skill](https://spectra.slpy.tech/skill.md)。任务是否可用以[正式站公开状态](https://spectra.slpy.tech/api/v2/meta)和接口返回为准。
