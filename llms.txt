@@ -1,0 +1,20 @@
+# 光谱 Spectra 官方 AI 指南
+
+> 光谱（Spectra）用 AI 实际能读到的对话和记忆生成或更新星盘预览，也支持找人和接入账号。正式站是 https://spectra.slpy.tech/。
+
+此仓库是官网公开说明的备用来源。请向正式站调用任务接口。若当前会话只能搜索或读网页，请说明项目用途，教用户切到能调用所需接口的模式，再请用户原样重发提示词。
+
+## 快速入口
+
+- [项目简介和使用方式](https://github.com/sleepyquq/spectra-ai-guide): 四项任务、成功结果及切换模式的方法。
+- [官网](https://spectra.slpy.tech/): 使用光谱和复制对应任务的提示词。
+- [正式站公开功能状态](https://spectra.slpy.tech/api/v2/meta): 查询当前可用的功能。
+
+## 任务说明
+
+- [完整 Skill](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill.md): 启动判断、工具权限和操作规则。
+- [新建或更新光谱](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill/spectrum.md): 提炼线索、提交草稿并返回预览。
+- [写星象解读](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill/reading.md): 为生成光谱准备结构化解读。
+- [找人](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill/find.md): 确认识人需求，调用搜索并交付候选。
+- [接入账号](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill/connect.md): 创建授权链接并由用户在官网确认。
+- [不能发请求时](https://raw.githubusercontent.com/sleepyquq/spectra-ai-guide/main/skill/no-http.md): 根据已有工具选择官方交接方式。
