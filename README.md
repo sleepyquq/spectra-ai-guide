@@ -19,6 +19,6 @@
 
 1. 先读[完整 Skill](skill.md)，根据用户的任务继续读[新建或更新光谱](skill/spectrum.md)、[写星象解读](skill/reading.md)、[找人](skill/find.md)或[接入账号](skill/connect.md)。
 2. 按任务说明向 `https://spectra.slpy.tech` 发送请求。生成预览和发起授权时，以接口返回的预览链接或确认链接为准。需要保存、点亮、确认授权或发信号时，请用户在网页上完成。
-3. 用户需要切换时，按当前客户端实际界面告诉他怎么操作。ChatGPT 可用工作模式，豆包可先尝试「工作任务」。已切换、工具只支持部分操作时，按[不能发请求时的说明](skill/no-http.md)判断可用的官方交接方式。
+3. 用户需要切换时，按当前客户端实际界面告诉他怎么操作。已知可用：豆包「工作任务」模式（对话框左下角点一下切换）、ChatGPT Work、腾讯 WorkBuddy（电脑端）。DeepSeek 只能对话和搜索，请引导用户换到能执行任务的客户端。只有用户要求生成光谱、当前模式能执行任务且工具已启用、但仍不能发送 POST 请求时，才按[不能发请求时的说明](skill/no-http.md)交付。
 
 本仓提供的是 2026-12-04 官网上已公开说明的备份。官网可访问时，可直接读取[官方 HTML 指南](https://spectra.slpy.tech/guide)或[线上 Skill](https://spectra.slpy.tech/skill.md)。任务是否可用以[正式站公开状态](https://spectra.slpy.tech/api/v2/meta)和接口返回为准。
